@@ -24,6 +24,7 @@ build/
 
 ## Firebase
 .firebase/
+.firebaserc
 
 ## IDE / OS
 .DS_Store
@@ -33,3 +34,5 @@ Thumbs.db
 
 ## Testes
 coverage/
+
+
