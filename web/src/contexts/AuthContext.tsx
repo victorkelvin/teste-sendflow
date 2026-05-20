@@ -1,4 +1,4 @@
-import {createContext, useState, useEffect, useContext, useEffectEvent} from 'react';
+import {createContext, useState, useEffect, useContext} from 'react';
 import { User, onAuthStateChanged } from 'firebase/auth';
 import { auth } from '../lib/firebase';
 
