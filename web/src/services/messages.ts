@@ -10,7 +10,7 @@ export const addMessage = (data: {
     contactIds: string[]
     body: string
     status: MessageStatus
-    scheduleAt: number | null
+    scheduledAt: number | null
 }) => addDoc(collection(db,COL), {...data, sentAt: null, createdAt: Date.now()});
 
 

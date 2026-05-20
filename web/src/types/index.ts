@@ -21,7 +21,7 @@ export interface Message {
     id: string
     userId: string
     connectionId: string
-    contactId: string[]
+    contactIds: string[]
     body: string
     status: MessageStatus
     scheduledAt: number | null
